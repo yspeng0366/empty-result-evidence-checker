@@ -1,0 +1,6 @@
+# Example only: every value below is an example for callers; the library
+# does not read configuration files.
+require_explicit_inspection: true   # example: gate for absence_confirmed
+require_complete_coverage: true     # example: gate for absence_confirmed
+require_authoritative_source: true  # example: gate for absence_confirmed
+max_evidence_records: 1000          # example: caller-side batch size
